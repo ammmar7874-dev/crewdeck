@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.9
+# Optional live-crew extras (free tiers exist for Groq / Gemini):
+# crewai>=0.80
+# langchain-core>=0.3
+# langchain-groq>=0.2
